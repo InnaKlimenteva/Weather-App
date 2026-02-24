@@ -1,0 +1,184 @@
+body {
+    background-image: url('https://images.unsplash.com/photo-1587923623987-c7e4083beb23?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MTR8fHN1bnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    
+    }
+
+    .clear {
+        background-image: url('https://media.istockphoto.com/id/1007768414/photo/blue-sky-with-bright-sun-and-clouds.webp?b=1&s=170667a&w=0&k=20&c=rHd7W8nOPEdKEnuMgpSnfC2OC9B_rwMe1HS7k_d-ORc=');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        margin: 0;
+        
+    }
+
+    .rainy {
+        background-image: url(' https://media.istockphoto.com/id/503284599/photo/rainy-weather.webp?b=1&s=170667a&w=0&k=20&c=lgzp0sKUeq04Hzd_8iAKDi21ovnbRk02zGF9CXKhngk=');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        margin: 0;
+        
+    }
+
+    .rain {
+
+    }
+
+    .clouds {
+        background-image: url('https://images.unsplash.com/photo-1505533321630-975218a5f66f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGNsb3VkeSUyMHNreXxlbnwwfHwwfHx8MA%3D%3D');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        margin: 0;
+    }
+
+    .thunderstorm {
+        background-image: url('https://media.istockphoto.com/id/1011777484/photo/cloud-storm-sky-with-thunderbolt-over-rural-landscape.webp?b=1&s=170667a&w=0&k=20&c=l0d0zJf6nFkOVE0LpowLNGFXxwTii8GYFd7PkQI1NSo=');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        margin: 0;
+    }
+
+    
+
+    .elseCondition {
+        background-image: url('https://images.unsplash.com/photo-1587923623987-c7e4083beb23?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MTR8fHN1bnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        margin: 0;
+        }
+
+
+
+#container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: "Roboto", sans-serif;
+    margin-bottom: 0;
+    }
+
+#header {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}    
+
+#input {
+    background-color: rgba(142, 127, 161, 0.3);
+    border-radius: 20px;
+    border: 3px solid #CDF3A2;
+    padding: 15px;
+    font-size: 20px;
+}
+
+#input:focus {
+    background-color: white;
+}
+
+#when-where {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#city {
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 5px 5px black;
+}
+
+#date {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 3px 3px black;
+}
+
+#now {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#feelsLike {
+    color: white;
+    font-size: 40px;
+    font-weight:bold;
+    text-shadow: 5px 5px black;
+}
+
+#temperature {
+    color: white;
+    font-size: 110px;
+    margin: 0;
+    text-shadow: 5px 10px black;
+    font-weight: bold;
+}
+
+#condition {
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    text-shadow: 5px 5px black;
+}
+
+#variation {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-shadow: 5px 5px black;
+}
+
+@media all and (max-width:500px){
+
+    #container{
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+    }
+
+    #feelsLike{
+        font-size: 30px;
+        margin-top: 7px;
+    }
+
+    #variation{
+        margin-top: 15px;
+        margin-bottom: 0px;
+        font-size: 20px;
+    }
+
+
+    #now {
+        margin-bottom: 0;
+        padding: 0px;
+    }
+
+    #temperature {
+        font-size: 80px;
+    }
+
+    #condition {
+        font-size: 30px;
+        margin-top: 5px;
+        margin-bottom: 0px;
+    }
+
+    #input {
+        background-color: rgba(142, 127, 161, 0.3);
+        border-radius: 10px;
+        border: 3px solid #CDF3A2;
+        padding: 7px;
+        font-size: 16px;
+    }
+
+}
